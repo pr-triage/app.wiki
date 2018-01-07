@@ -3,6 +3,7 @@
 ### /tmp/.__glitch__start.sh: line 1: null: command not found
 
 - [ ] Ensure you have `npm start` command in package.json
+
     If you do not have the command, You will get the following error `/tmp/.__glitch__start.sh: line 1: null: command not found` on console of Glitch. See: [Node: command not found](https://support.glitch.com/t/github-imports-silently-fail-when-not-logged-in/1013)
 
 ### Console node version appears to be different from the project  
