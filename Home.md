@@ -1,4 +1,4 @@
-## Trouble shooting for Gltich
+## :flags: Trouble shooting for Gltich
 
 ### /tmp/.__glitch__start.sh: line 1: null: command not found
 
